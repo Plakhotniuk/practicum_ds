@@ -37,4 +37,5 @@ dependencies = [
     "pyspark==3.5.9",
     "mlflow==3.6.0",
     "torch<=2.2.2",
+    "transformers[torch]>=5.0.0",
 ]
